@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>B2K CHEATS - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="main-panel">
+        <div class="header">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <div class="logo-text">B2K<span>CHEATS</span></div>
+            </div>
+            <div class="header-right">VOICE v1.0</div>
+        </div>
+
+        <div class="info-bar">
+            <div class="info-item">
+                <span class="info-label">Bot Code:</span>
+                <span class="info-value" id="botTeamCode">1694161</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Active Server:</span>
+                <span class="info-value active-server" id="activeServer">India</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Max UID:</span>
+                <span class="info-value">5</span>
+            </div>
+        </div>
+
+        <!-- Server Selection Buttons -->
+        <div class="server-container">
+            <button class="server-btn india active" id="serverIndia" data-server="india" data-api="https://bankeyhwhdh-my-ff-bot.hf.space">🇮🇳 INDIA</button>
+            <button class="server-btn pakistan" id="serverPakistan" data-server="pakistan" data-api="https://bankeyhwhdh-b2k-ff-pk-bot.hf.space">🇵🇰 PAKISTAN</button>
+            <button class="server-btn bangladesh" id="serverBangladesh" data-server="bangladesh" data-api="https://bankeyhwhdh-bd-bot-ff.hf.space">🇧🇩 BANGLADESH</button>
+        </div>
+
+        <!-- Team Code with Add Button -->
+        <div class="team-code-section">
+            <div class="team-code-field">
+                <input type="text" id="teamCode" placeholder=" ">
+                <label>Team Code</label>
+            </div>
+            <div class="add-uid-btn" id="addUidBtn" title="Add UID">+</div>
+        </div>
+
+        <!-- Dynamic UID Container -->
+        <div class="uid-container" id="uidContainer">
+            <!-- Default first UID -->
+            <div class="uid-item" id="uid-1">
+                <div class="uid-field">
+                    <input type="text" id="uid1" placeholder=" " class="uid-input">
+                    <label>UID 1</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Max UID Note -->
+        <div class="max-uid-note" id="maxUidNote">Maximum 5 UIDs allowed</div>
+
+        <!-- Category Buttons from EMOTE_DATA -->
+        <div class="category-container" id="categoryContainer"></div>
+
+        <div class="emote-grid" id="emoteGrid"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Processing...</div>
+    </div>
+
+    <!-- Sound Toggle -->
+    <div class="sound-toggle" id="soundToggle">🔊</div>
+
+    <!-- Voice Status -->
+    <div class="voice-status" id="voiceStatus">🔊 Voice Active</div>
+
+    <!-- Link to the main script -->
+    <script src="script.js"></script>
+</body>
+</html>
